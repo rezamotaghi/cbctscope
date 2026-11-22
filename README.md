@@ -68,8 +68,8 @@ installation to the keyboard reference, lives in [docs/manual](docs/manual/).
 
 ## Run it
 
-Three steps, no technical background needed. CBCTScope is not an
-installed app with an icon: it is a small local program you start once per
+Three steps, no technical background needed. Run from the repository, CBCTScope is not an
+installed app (the desktop app below is): it is a small local program you start once per
 reading session, and your browser is the screen. Everything is undone by
 deleting the folder.
 
@@ -157,7 +157,7 @@ own export, with a progress panel until the volume is on screen.
 **The scan never leaves your computer: the browser reads the files you choose
 into the tab, and the page sends them nowhere.** The site is static files, and its Content Security Policy forbids the page to
 contact any host but its own and the model providers of the in-page agent
-below, which receive nothing unless you switch the agent on. Marks are kept in the browser's own
+below (or a model server on your own computer), which receive nothing unless you switch the agent on. Marks are kept in the browser's own
 storage and travel as a marks file (**Save marks to file** / **Load marks from
 file**). The browser must hold the whole volume in memory, so a large volume
 shows a notice first; the repository viewer holds it in a tab as well and shows no notice. AI-agent control (MCP)
@@ -239,7 +239,7 @@ stack (a zip of one PNG per slice at the displayed window, plus a geometry `meta
 a NIfTI volume (`.nii.gz`, HU values, for Slicer, ITK-SNAP, nibabel, MONAI), and an STL
 surface mesh (marching cubes at a chosen HU threshold, honoring the 3D crop box, for
 printing or CAD). Everything is computed in the browser and saved to this machine's
-Downloads: nothing is uploaded, the same local-first constraint as reading.
+Downloads (the desktop app asks where, starting in Downloads): nothing is uploaded, the same local-first constraint as reading.
 
 ## Privacy
 
@@ -248,9 +248,9 @@ The safe behavior is the only behavior the software has:
 - Scans are read **in place** from the folder you pick. Nothing is copied or
   uploaded anywhere; there is no account, and no instance receives scans: the
   site is static files. The browser reads the scan into the tab, and the scan
-  stays there unless you switch on the in-page agent, which sends the
-  snapshots it asks for to the model provider you chose.
-- Everything, including the AI-agent connection, stays on this machine. In
+  stays there unless you switch on the in-page agent, which sends your requests and the
+  snapshots it asks for to the model provider you chose, or to a model server on your own computer.
+- The MCP connection stays on this machine. In
   technical terms: the server binds to 127.0.0.1 and rejects any request whose
   Host or Origin is not loopback, so neither another device on your network
   nor a hostile web page in another tab (DNS rebinding, cross-site POSTs) can

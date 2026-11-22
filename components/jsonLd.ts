@@ -5,7 +5,7 @@
 // (components/downloads.ts), the user manual, the manual's MPR still as its screenshot, the
 // eight reading modes as its features (their names in docs/manual/manifest.json), the source,
 // the concept DOI (the citation's, components/citation.ts), the author's project page, and the
-// author as a Person with the @id his own site gives him, his name, title, site, ORCID and
+// author as a Person with the @id his own site gives him, his name with its prefix and alternate form, title, site, ORCID and
 // GitHub profile (CITATION.cff and the repository address). The home page adds the WebSite
 // record. On the questions and answers page, its questions and answers as a FAQPage, from the
 // array the page renders. No ratings, no reviews, no medical types.

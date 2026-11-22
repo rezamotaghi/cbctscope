@@ -28,7 +28,7 @@ reading aid and do not crop the saved PNG.
 
 **Export** in the header exports the current **volume** (it is hidden for 2D
 radiographs). Three formats, all computed in the browser and saved to
-Downloads:
+Downloads (in the desktop app, a save panel opens that starts in Downloads):
 
 - **PNG slice stack** (`.zip`): one PNG per slice at the currently displayed
   window, for slides, papers, and any image tool. Choose which planes (axial,
@@ -55,7 +55,7 @@ slice interval or threshold. On a short window the panel scrolls inside
 itself rather than running its buttons off the bottom of the screen.
 
 > **Note.** Exports inherit the privacy properties of the viewer: they are
-> written by your browser to your Downloads folder and nowhere else. What you
+> written by your browser to your Downloads folder or, in the desktop app, to the folder you choose in its save panel, and nowhere else. What you
 > do with an exported file is then outside the program's control; the
 > patient-data responsibility travels with the file.
 

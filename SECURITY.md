@@ -133,13 +133,13 @@ process, and the scans are all on one machine controlled by one person.
 - There is no authentication, and there is not meant to be. Anyone who can reach the loopback
   interface of the machine, or run code on it, is already inside the boundary.
 - Do not expose the port. Do not put it behind a reverse proxy, a tunnel, or a container
-  port mapping that publishes it. There is no hosted instance and there never will be one.
+  port mapping that publishes it. No hosted instance receives scans, and none ever will; cbctscope.com serves static files only.
 
 ## Data handling
 
 - Scans are read in place from the folder you pick. Nothing is copied or uploaded.
 - The local app and the desktop app: no telemetry, no analytics, no outbound network calls,
-  except the requests of the opt-in in-page agent to the model provider the clinician chose,
+  except the requests of the opt-in in-page agent to the model provider or loopback model server the clinician chose,
   after they switch it on.
 - Absolute file paths never reach the browser or the agent transcript. The UI shows a display
   label derived from the folder and file names you opened, plus technical geometry.
@@ -147,7 +147,7 @@ process, and the scans are all on one machine controlled by one person.
   (labels, world-mm coordinates, HU statistics) and a pointer to the last source opened.
   Never pixels. Demo mode writes neither.
 - Exports (PNG stack, NIfTI, STL) are computed in the browser and saved to this machine's
-  Downloads folder.
+  Downloads folder (the desktop app asks where, starting in Downloads).
 
 Note that the annotation sidecars and the last-source pointer are stored unencrypted in your
 home directory. They contain coordinates and measurements, not images, but treat them as you

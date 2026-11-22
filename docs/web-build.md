@@ -1,6 +1,6 @@
 # The web build and the packaged app
 
-Status: design contract, milestone 1 in progress. This file is the contract for the browser
+Status: contract of the built web build and desktop app. This file is the contract for the browser
 build of CBCTScope: the one served at cbctscope.com and the one inside the packaged desktop
 app. It names what is built, what is forbidden, and the check that proves each claim. The
 viewer's code is shared by every surface; this file describes only what differs.
@@ -270,7 +270,8 @@ page-view counter's rule and its insertion (`tests/siteCounter.test.ts`).
 End-to-end (Playwright, Chromium, against `out/` on a static server): the phantom renders
 (the canvas is not blank); the fixture folder opens through the directory input; every view
 mode mounts; the research-use dialogue appears once; the size notice appears on a
-low-threshold test build; no off-origin request happens; the two sidecar actions round-trip;
+low-threshold test build; no off-origin request happens; the two sidecar actions round-trip; Help, Share CBCTScope hands
+the site's address to the share sheet or the clipboard (`tests/e2e/share.spec.ts`);
 a build with the base path (`/cbctscope`, served under that prefix only) renders the
 phantom, starts the assembly worker and compiles a codec WASM from under the prefix.
 
@@ -437,8 +438,9 @@ every push and pull request, and then runs `tests/siteExport.test.ts` again on t
   is not used. `/` and `/manual/` are their folders' `index.html`.
 - A miss answers 404 with the export's `404.html` (an error-phase route).
 
-The host's own request statistics are the only visitor numbers; no script runs in the page
-to count anyone.
+Visitor numbers come from Vercel Web Analytics' page-view counter in the sitemap's pages
+(section 3) and the host's own request statistics; no other script in the page counts anyone,
+and nothing in the desktop app or the local app counts.
 
 ### The check after a deploy
 
@@ -720,7 +722,7 @@ gains one layout line for `lib/browser/` and `lib/shared/` inside its byte cap.
 
 - Host: Vercel (the owner's decision of 12/11/26, before the first public launch), in place of
   GitHub Pages: real response headers, and the host's own request statistics with no script
-  in the page. Vercel builds and publishes the site from `main` through its Git integration
+  in the page (the sitemap's pages also carry Web Analytics' counter, section 3). Vercel builds and publishes the site from `main` through its Git integration
   (section 9).
 - Sidecars in IndexedDB plus a marks file, not downloads only.
 - Size notice threshold 512 MiB of voxels, unmeasured; the builder measures Chromium's limit
@@ -1050,7 +1052,7 @@ one site address (`components/siteAddress.mjs`: `SITE_URL`, `https://cbctscope.c
   (`phone-mpr.webp`) as its screenshot, the eight reading modes by the manual's names as its
   features, the repository, the author's project page and the DOI address as `sameAs`, the
   concept DOI, and the author as a `Person` with the `@id` of his own site's record
-  (`https://rezamotaghi.com/#person`), his name with its prefix, his title, his site, ORCID and
+  (`https://rezamotaghi.com/#person`), his name with its prefix and "Dr. Reza Motaghi" as its alternate name, his title, his site, ORCID and
   GitHub profile. The home page adds a `WebSite` record (`https://cbctscope.com/#website`). No ratings, reviews or medical types. The questions and
   answers page carries one JSON-LD `FAQPage` instead, its questions and answers as the page
   shows them. Each block is a data block the browser never executes, so `scripts/build-web.mjs` gives it no `script-src` hash.

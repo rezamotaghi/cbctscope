@@ -1,6 +1,6 @@
 // The home page's state until the viewer mounts (docs/web-build.md, section 7): a heading, what
 // CBCTScope is and who made it, where scans are read, the research-use sentence, and plain
-// links to the manual, the eight reading guides, the About and legal pages, the source and the
+// links to the manual, the eight reading guides, the questions and answers page, the About and legal pages, the source and the
 // author's page. It is the loading state of the client-only viewer (components/HomeViewer.tsx),
 // so the exported HTML carries it before any script runs; the viewer then takes its place.
 // In the web build it is also the phone page: the same heading and sentences, rendered once,

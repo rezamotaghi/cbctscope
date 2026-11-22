@@ -33,7 +33,7 @@ The viewer writes exactly one folder, the app-data folder `~/.cbctscope`
 
 Demo mode writes neither. Deleting the folder resets the viewer completely
 and touches no scan. Snapshots and exports (chapter 7) are written by your
-browser to Downloads, like any file a web page saves.
+browser to Downloads or, in the desktop app, to the folder you choose in its save panel, like any file a web page saves.
 
 **Removing the desktop app.** The desktop app (section 2.6) does not use
 `~/.cbctscope`: its marks, the research-use acknowledgement, the agent
@@ -91,8 +91,8 @@ to your browser, and the page sends your scan nowhere.
   The in-page agent (section 9.6) runs in an isolated frame with a policy of its
   own that allows the three model providers' API hosts and a model server on
   this computer's loopback, and nothing else. The frame exists only after you
-  switch the agent on, and then contacts only the provider you chose, with
-  the snapshots the agent asks for. The project's tests fail on any request to
+  switch the agent on, and then contacts only the provider or model server you chose, with
+  your requests and the snapshots the agent asks for. The project's tests fail on any request to
   another host before that and on any absolute address in the browser code
   outside one reviewed list. A marks file or an export leaves the browser
   only as a download you trigger.

@@ -16,7 +16,7 @@ CBCTScope: a complete, local-first CBCT and 2D radiograph viewer (Next.js + Corn
 
 ## Layout
 
-- `app/` Next.js app router: the single reading screen plus `/api/cbct/*` (volume sources) and `/api/agent/*` (the MCP bridge).
+- `app/` Next.js app router: the viewer and site pages plus `/api/cbct/*` (volume sources) and `/api/agent/*` (the MCP bridge).
 - `components/cbct/` the viewer: `CbctApp` (shell/state), `CbctViewport` (MPR + 3D), one component per reading mode, pure math modules, `agent/` (the opt-in in-page agent).
 - `lib/server/` volume sources: `localSource` (read in place), `fused` (stitches, in memory), `phantom`, `dicom`, `agentBus` (command bus), `config`.
 - `lib/browser/` the web build's `browserSource` behind the `VolumeSource` seam (client code imports `components/cbct/source.ts`); `lib/shared/` DICOM helpers, the phantom, the verbs (`verbs.mjs`) for both sides. Contract: `docs/web-build.md`.

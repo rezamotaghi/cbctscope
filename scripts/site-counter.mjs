@@ -2,7 +2,7 @@
 // its documented plain-HTML form, one external script on the site's own origin, with no inline
 // stub and no cookie (vercel.com/docs/analytics/quickstart). Only the site's build
 // (scripts/build-web.mjs --site) writes it, and only into the pages sitemap.xml lists: the home
-// page, the About and legal pages and every manual page. The update page (which the desktop
+// page, the About, legal and questions and answers pages and every manual page. The update page (which the desktop
 // app's Check for Updates opens), the agent frame and the 404 page never carry it, and neither
 // does any page of the plain web build, which the desktop app and the local app serve.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';

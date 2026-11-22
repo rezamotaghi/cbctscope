@@ -72,7 +72,8 @@ left to right:
    passes on the website's address, cbctscope.com, and never anything of the
    scan on screen: where the browser has a share sheet it opens it;
    elsewhere, and in the desktop app, it copies the address and the entry
-   reads "Link copied: cbctscope.com". The links inside the
+   reads "Link copied: cbctscope.com". If the address cannot be copied, the entry
+   reads "Could not copy. The address is cbctscope.com". The links inside the
    manual to other pages of the project open only when you click them; the
    viewer itself contacts no other site unless you switch the agent on
    (chapter 10).
