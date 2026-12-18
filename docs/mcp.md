@@ -24,7 +24,7 @@ The attack: a server hides instructions in its tool descriptions, or changes the
 
 What CBCTScope does:
 
-- The verb set is closed. The fifteen tools are registered once at startup from fixed text in `lib/shared/verbs.mjs` (imported by `mcp/server.mjs`, and by the in-page agent below); the server never adds, edits, or removes a tool while it runs.
+- The verb set is closed. The fifteen tools are registered for each connection from fixed text in `lib/shared/verbs.mjs` (imported by `mcp/server.mjs`, and by the in-page agent below); the server never adds, edits, or removes a tool while it runs.
 - `tools/list` is deterministic: the SDK lists the tools in registration order, so one release always presents the same list.
 - No verb executes code. A poisoned instruction can at most make the agent navigate, bookmark, or capture.
 - Every tool declares annotations (read-only or not, never destructive, never open-world). They are hints: the specification tells hosts to treat annotations as untrusted unless the server is trusted, and a host may show them or ignore them.
@@ -65,7 +65,7 @@ The attack, or the accident: a model calls verbs without end, on its own or beca
 
 What CBCTScope does:
 
-- Every call waits for the viewer's answer and times out (15 s by default, 60 s at most), so no call hangs.
+- Every verb sent to the viewer's tab waits for its answer and times out (15 s by default, 60 s at most). `open_scan` and `list_volumes` are answered by the viewer's server itself, and `pick_scan` waits for the native dialog, 290 s at most.
 - No verb deletes or overwrites. The only verb that writes is `save_view`, which adds an agent-badged view.
 - Closing the viewer tab stops everything: with no viewer connected, every verb fails at once.
 
@@ -285,7 +285,7 @@ Sources: [OpenAI MCP docs](https://learn.chatgpt.com/docs/extend/mcp); [Claude r
 | `snapshot` | none | PNG of the current viewing area, all visible panes, plus the one-line state caption. |
 | `reset_view` | optional `full` | Cameras back to orthogonal; `full` also resets window, inversion, and gamma. |
 
-Every verb returns the resulting viewer state as text and as structured content, so the agent always knows where it stands without a follow-up call. Every tool declares its annotations (read-only or not, never destructive, never open-world) and an output schema, so a host can show what a verb does before running it.
+Every verb except `open_scan`, `pick_scan`, `list_volumes` and `list_views` returns the resulting viewer state as text and as structured content, so the agent always knows where it stands without a follow-up call; those four return the opened source, the volume catalog or the saved views the same way. Every tool declares its annotations (read-only or not, never destructive, never open-world) and an output schema, so a host can show what a verb does before running it.
 
 When the selected image is a 2D radiograph (catalog `kind: "xray"`), the volumetric
 verbs answer with a clear error instead of acting: `set_view_mode` (all modes are
@@ -323,7 +323,7 @@ working by hand; agent commands always go to exactly one tab, never race between
 
 ## Checking the surface
 
-`npm run mcp:smoke` (with the demo viewer running and a browser tab open) spawns the server the way a host does and walks every tool, resource, and prompt on the phantom, failing on the first wrong answer. It walks once per protocol revision (a client that opens with `initialize`, then one pinned to 2026-07-28) and checks that a client which probes and falls back lands on 2026-07-28; `npm run mcp:smoke -- --era=2025-11-25` or `--era=2026-07-28` runs one walk. `npm run mcp:smoke -- --pick` also opens the native dialog.
+`npm run mcp:smoke` (with the demo viewer running and a browser tab open) spawns the server the way a host does and walks the surface on the phantom: it lists every tool, resource, and prompt, calls thirteen of the fifteen verbs (`pick_scan` only with `--pick`, `open_scan` never), reads two resources, renders two prompts, and exits non-zero when any check failed. It walks once per protocol revision (a client that opens with `initialize`, then one pinned to 2026-07-28) and checks that a client which probes and falls back lands on 2026-07-28; `npm run mcp:smoke -- --era=2025-11-25` or `--era=2026-07-28` runs one walk. `npm run mcp:smoke -- --pick` also opens the native dialog.
 
 ## A note on trust
 

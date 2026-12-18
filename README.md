@@ -19,8 +19,8 @@ skull base and the sphenoid sinus in the bone window, beside a bone 3D render
 of the facial skeleton.*
 
 - **Clinicians and students:** read the CBCT exports already on your computer
-  in eight purpose-built modes, free, with no account, no upload, and nothing
-  leaving the machine. It starts on a built-in phantom, so the whole viewer can
+  in eight purpose-built modes, free, with no account and no upload.
+  It starts on a built-in phantom, so the whole viewer can
   be learned with zero patient data.
 - **Researchers:** one instrument that reads CBCT volumes and 2D radiographs
   under identical display settings, for multi-reader studies, with NIfTI, STL,
@@ -35,12 +35,13 @@ panoramic with nerve tracing, TMJ, freehand reslice, virtual cephalogram,
 region growing with airway analysis, and two-volume stitching. It reads 2D
 radiographs (panoramic, intraoral, CR and DX) in the same instrument, under
 the same display settings. It is free, open source, and local-first: no
-account, no cloud, no upload, ever. No agent is required; CBCTScope is a
+account, no upload, ever. No agent is required; CBCTScope is a
 complete standalone viewer.
 
 Through a built-in [MCP](https://modelcontextprotocol.io) server, an agent
-can open scans, switch reading modes, set the window, move through slices,
-and take snapshots, and nothing more: it never produces findings. The agent
+can open scans, switch reading modes, set the window and the 3D style, move
+through slices and along the panoramic arch, save and restore views, reset
+the view, and take snapshots, and nothing more: it never produces findings. The agent
 moves the camera. The human reads. That split was the design from the first
 commit. To our knowledge,
 CBCTScope is the first purpose-built CBCT reading viewer with native AI-agent
@@ -75,7 +76,7 @@ deleting the folder.
 
 **System requirements**
 
-- **Node.js 22 or later**: the free runtime that runs the viewer, the way a
+- **Node.js 22 to 26**: the free runtime that runs the viewer, the way a
   browser runs a web page.
 - **A current desktop browser** with WebGL2 (Chrome, Edge, Firefox, or
   Safari). The 3D render and all reformats are computed on this machine, so a
@@ -83,7 +84,7 @@ deleting the folder.
   read more comfortably with more memory.
 - **macOS, Windows, or Linux.**
 
-1. **Install Node.js 22 or later** from [nodejs.org](https://nodejs.org):
+1. **Install Node.js 22 to 26** from [nodejs.org](https://nodejs.org):
    download the LTS installer, run it, accept the defaults.
 2. **Get CBCTScope.** Click the green **Code** button at the top of this page,
    choose **Download ZIP**, and unzip it somewhere you can find again (Desktop
@@ -258,10 +259,10 @@ The safe behavior is the only behavior the software has:
 - No absolute file paths reach the browser or the agent transcript. The UI
   shows a display label derived from the last folder and file names of what
   you opened, plus technical geometry only.
-- The only writes are an app-data folder (`~/.cbctscope`) holding your
-  annotation sidecars (labels, world-mm coordinates, HU statistics) and a
-  pointer to the last source you opened, so the viewer can restore it. Never
-  pixels. Demo mode writes neither.
+- Apart from the snapshots and exports you save, the local app writes only an
+  app-data folder (`~/.cbctscope`) holding your annotation sidecars (labels,
+  world-mm coordinates, HU statistics; never pixels) and a pointer to the last
+  source you opened, so the viewer can restore it. Demo mode writes neither.
 
 ## AI-agent control (MCP)
 
@@ -276,8 +277,8 @@ above.*
 If you use an AI assistant that speaks MCP (Claude Code, Claude Desktop, and
 others), it can drive the viewer for you: open a scan (or let you pick one in
 the native dialog, so it never sees the path), switch reading modes, set the
-window, step through slices, walk the panoramic arch, bookmark and restore
-saved views, take snapshots to look at. It cannot do more than that, by
+window and the 3D style, step through slices, walk the panoramic arch,
+bookmark and restore saved views, reset the view, take snapshots to look at. It cannot do more than that, by
 design: no tool returns a finding or an interpretation, and no tool executes
 code, so the agent can never become the reader. A view the agent saves is
 badged **agent** in the viewer, so a bookmark is never mistaken for yours. A
@@ -285,7 +286,7 @@ snapshot the agent asks for goes to the agent's model: under a cloud host it
 leaves this computer as part of that chat, under a local host it does not.
 
 Every verb declares what it does (read-only or not, never destructive), returns
-structured state, and comes with read-only resources and four ready-made
+a structured result, and comes with read-only resources and four ready-made
 reading choreographies as prompts; `docs/mcp.md` has the full contract. For
 Claude Desktop, each release also carries a one-click `cbctscope-<version>.mcpb`
 bundle of the server, and the repository ships an Agent Skill in
@@ -310,7 +311,7 @@ CBCTScope is one of a pair of agent-native instruments built on the same princip
 
 ## Why this exists
 
-CBCTScope was built on one rule: the agent moves the camera, the human reads. The field has since arrived at the same place. The first benchmark of agents operating a radiology viewer ([ABRA](https://arxiv.org/abs/2605.11224), May 2026) found ten current models executing viewer actions at 89 percent or better while reaching correct outcomes on only 0 to 25 percent of real annotation tasks, and located the bottleneck in perception, not in tool orchestration. A navigation-only agent surface is the strong half of that result, by design. Neighboring projects exist and deserve credit: [dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) and the [Flux Inc. DICOM MCP server](https://github.com/fluxinc/dicom-mcp-server) query PACS metadata over MCP, [dicom-viewer-mcp-app](https://github.com/ThalesMMS/dicom-viewer-mcp-app) prototypes MCP-driven DICOM slice rendering, and [mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) drives 3D Slicer through raw Python execution. [PrismaMRI](https://github.com/AbramovychYurii/PrismaMRI) is a general MRI and CT viewer whose Claude Desktop MCP bridge, since 31/05/26, lets the agent navigate, set the window, measure, pin findings graded by severity, and write a structured description of the study that the user can export as a PDF report. The Agent module of [Slicer Automated Dental Tools](https://github.com/DCBIA-OrthoLab/SlicerAutomatedDentalTools), since 20/07/26, has a local model (Qwen3-8B through Ollama) pick, configure, and run one of the extension's CBCT and intraoral-scan analysis tools, such as segmentation, landmarking, or orientation, from a natural-language request inside 3D Slicer. None of these six is a purpose-built CBCT reading environment, and none constrains the agent to a small set of clinical navigation verbs: each gives the agent something other than the camera, PACS queries, code execution, analysis tools, or the findings themselves. CBCTScope does both: a dental and maxillofacial reading workflow, plus an agent surface that is deliberately navigation-only.
+CBCTScope was built on one rule: the agent moves the camera, the human reads. The field has since arrived at the same place. A benchmark of agents operating a radiology viewer ([ABRA](https://arxiv.org/abs/2605.11224), May 2026) found ten current models executing viewer actions at 89 percent or better while reaching correct outcomes on only 0 to 25 percent of real annotation tasks, and located the bottleneck in perception, not in tool orchestration. A navigation-only agent surface is the strong half of that result, by design. Neighboring projects exist and deserve credit: [dicom-mcp](https://github.com/ChristianHinge/dicom-mcp) queries, reads, and moves data on DICOM servers over MCP, the [Flux Inc. DICOM MCP server](https://github.com/fluxinc/dicom-mcp-server) tests DICOM connectivity, [dicom-viewer-mcp-app](https://github.com/ThalesMMS/dicom-viewer-mcp-app) is a prototype that shows DICOM images inside the chat for the user to browse, and [mcp-slicer](https://github.com/zhaoyouj/mcp-slicer) drives 3D Slicer through raw Python execution. [PrismaMRI](https://github.com/AbramovychYurii/PrismaMRI) is a general MRI and CT viewer whose Claude Desktop MCP bridge, since 31/05/26, lets the agent navigate, set the window, measure, pin findings graded by severity, and write a structured description of the study that the user can export as a PDF report. The Agent module of [Slicer Automated Dental Tools](https://github.com/DCBIA-OrthoLab/SlicerAutomatedDentalTools), since 20/07/26, has a local model (Qwen3-8B through Ollama) pick, configure, and run one of the extension's CBCT and intraoral-scan analysis tools, such as segmentation, landmarking, or orientation, from a natural-language request inside 3D Slicer. None of these six is a purpose-built CBCT reading environment, and none constrains the agent to a small set of clinical navigation verbs: the first two reach DICOM servers, the third shows images to the user, and the last three give the agent code execution, the findings themselves, or analysis tools. CBCTScope does both: a dental and maxillofacial reading workflow, plus an agent surface that is deliberately navigation-only.
 
 ## Development
 

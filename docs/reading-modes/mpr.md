@@ -151,7 +151,7 @@ is reopened.
 
 ## Over MCP
 
-Every verb applies here. `navigate_slice` moves the three panes, `set_3d_style` picks
+Every verb applies here except `navigate_arch`, which works in pano only. `navigate_slice` moves the three panes, `set_3d_style` picks
 the 3D pane's style, and the saved-view verbs (`list_views`, `goto_view`, `save_view`)
 work on this mode's views; a view the agent saves carries the **agent** badge.
 `viewer_state` reports each pane's slice in the pane count with its direction. A typical

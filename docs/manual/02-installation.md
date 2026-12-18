@@ -11,7 +11,7 @@
 
 ## 2.1 System requirements
 
-- **Node.js 22 or later**: the free runtime that runs the viewer. Download the
+- **Node.js 22 to 26**: the free runtime that runs the viewer. Download the
   LTS installer from [nodejs.org](https://nodejs.org) and run it with the
   default options.
 - **A current desktop browser** with WebGL2 (Chrome, Edge, Firefox, or

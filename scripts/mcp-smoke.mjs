@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // Live smoke test of the MCP surface against a RUNNING viewer with a browser tab open
 // (npm run demo, then open http://localhost:3810). Spawns mcp/server.mjs the way a host
-// does, walks every tool, resource, and prompt on the demo phantom, and fails on the first
-// wrong answer. The server is dual-era, so the walk runs once per protocol era: a client
+// does and walks the surface on the demo phantom: lists every tool, resource, and prompt, calls
+// thirteen of the fifteen verbs (pick_scan only with --pick, open_scan never), reads two
+// resources, renders two prompts, and exits non-zero when any check failed. The server is
+// dual-era, so the walk runs once per protocol era: a client
 // that opens with `initialize` (revision 2025-11-25, Claude Desktop and most hosts today)
 // and a client pinned to the stateless revision 2026-07-28 (`server/discover`, per-request
 // `_meta`). A third connection in `auto` mode, the probe-then-fall-back that dual-era hosts

@@ -15,8 +15,8 @@ abstract: >-
   rendering, multi-slice grid, curved panoramic reconstruction with nerve
   tracing, TMJ with axis-corrected sections, freehand reslice, virtual
   cephalogram, region growing with airway analysis, and two-volume stitching.
-  Scans never leave the user's computer: the server binds to loopback, nothing
-  is uploaded, and no instance receives scans. To our knowledge it is also the
+  No scan is uploaded: the server binds to loopback, and no instance receives
+  scans. To our knowledge it is also the
   first purpose-built CBCT reading viewer with native AI-agent control, built on
   one rule, the agent moves the camera and the human reads: a built-in Model
   Context Protocol (MCP) server exposes fifteen navigation-only verbs (open or

@@ -137,8 +137,9 @@ design.
 | `snapshot` | none | PNG of the current viewing area, all visible panes, with the state caption. |
 | `reset_view` | optional `full` | Cameras back to orthogonal; `full` also resets window, inversion, gamma. |
 
-Every verb returns the resulting viewer state, so the agent always knows where
-it stands. When the selected image is a 2D radiograph, the volumetric verbs
+Every verb except `open_scan`, `pick_scan`, `list_volumes` and `list_views`
+returns the resulting viewer state, so the agent always knows where it stands;
+those four return the volumes or the saved views. When the selected image is a 2D radiograph, the volumetric verbs
 (`set_view_mode`, `set_3d_style`, the HU presets) answer with a clear error
 instead of acting; numeric windowing, `snapshot`, and `reset_view` work
 unchanged. A verb the current reading mode cannot serve (a slice in ceph mode,

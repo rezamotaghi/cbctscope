@@ -6,16 +6,16 @@ CBCTScope opens the CBCT exports already on your computer and reads them in
 eight purpose-built modes. It comes in three forms (chapter 2): the website
 cbctscope.com with nothing installed, the desktop app for macOS and Windows,
 and a small local program started from the repository, with your web browser
-as the screen. Your scan is never uploaded. There is no account and no cloud;
+as the screen. Your scan is never uploaded. There is no account;
 the scan is read in place from the folder it is already in, and nothing of it
 leaves your machine except the snapshots of the optional agent, after you
 switch it on (chapter 9).
 
 Three ideas organize the whole program:
 
-1. **Local-first.** No scan is uploaded. The desktop app and the repository
-   viewer work without a network connection, and by construction the viewer
-   cannot send a scan anywhere (chapter 10 details the mechanism).
+1. **Local-first.** No scan is uploaded, and the desktop app and the
+   repository viewer work without a network connection (chapter 10 details the
+   mechanism).
 2. **One instrument, eight reading modes.** The same opened volume can be read
    as orthogonal MPR slices with a 3D render, a multi-slice grid, a curved
    panoramic with cross-sections, axis-corrected TMJ sections, a freehand

@@ -69,6 +69,7 @@ volume is A; you pick B from the catalog.
 
 `open_scan`, `list_volumes`, `select_volume`, `set_view_mode` (mode `stitch`),
 `set_window_level`, and `snapshot` apply; the snapshot captures the tri-plane overlay.
+`navigate_slice` has nothing to move here (it works in MPR, grid, and pano) and answers with a clear error.
 Registration, the overlay mode, and bake are on-screen controls with no agent verb. Once
 a fusion is baked, its `fused_` volume appears in `list_volumes` and can be opened with
 `select_volume`. Example sequence: `set_view_mode` to `stitch`, `snapshot`, then after

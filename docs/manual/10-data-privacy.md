@@ -50,7 +50,7 @@ section 2.6 gives the steps. They hold no pixels and no scan.
 
 ## 10.3 What remains your responsibility
 
-CBCTScope keeps pixels on this machine; it cannot govern what leaves it by
+CBCTScope uploads no scan; it cannot govern what leaves this machine by
 other routes. Three habits close the loop:
 
 - **Folder names appear on screen.** The display label is built from your

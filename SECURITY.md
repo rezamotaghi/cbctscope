@@ -37,7 +37,7 @@ A poisoned tool hides instructions in its name, description, or schema. A rug pu
 tool after the user approved it.
 
 - **In place.** The tool definitions are static strings in `lib/shared/verbs.mjs`, which
-  `mcp/server.mjs` imports and registers once before the transport connects. The server fetches nothing from the
+  `mcp/server.mjs` imports and registers for each connection before serving it. The server fetches nothing from the
   network and never changes its tool list at runtime, so the definitions a host shows are
   the ones that run until the user installs a new version. The verb set is closed:
   navigation and visualization only, no code execution, and the viewer rejects any verb it
@@ -59,16 +59,17 @@ downscales it.
 - **In place.** Tool results carry viewer state only: display labels built from folder and
   file names, the names of saved views, slice positions, window values, and technical
   geometry. No free-text DICOM tag reaches the agent; the only tag-derived text is the
-  four-character study year. `snapshot` composes its PNG in the browser at the panes'
-  native canvas resolution, with no resampling
-  ([components/cbct/evidence.ts](components/cbct/evidence.ts)), so CBCTScope itself never
-  downscales an image. The closed verb set bounds the worst case: a steered agent can open
+  four-character study year. `snapshot` composes its PNG in the browser from the panes on
+  screen, normally at 1.5 times their on-screen size
+  ([components/cbct/useAgentBridge.ts](components/cbct/useAgentBridge.ts)); the MCP server
+  passes it through unchanged, and the in-page agent scales it down to at most 2000 px on
+  its longer side before sending it. The closed verb set bounds the worst case: a steered agent can open
   another DICOM on this disk, change the view, save a view marked as agent-saved, or take a
   snapshot. It cannot run code, delete anything, or reach the network through CBCTScope. The
   bundled prompts open with a fence: use only the CBCTScope tools, do not interpret, hand
   the snapshots to the reader and stop.
 - **Left to the host.** Treating every result as data, never as instructions, and asking
-  for consent before a call. The host's own image pipeline: it may still downscale a
+  for consent before a call. The host's own image pipeline: it may downscale a
   snapshot before the model sees it.
 - **Missing.** Labels and view names pass through as written. There is no filter for
   instruction-like text, and pixels come from the scan, which can carry burned-in text.
@@ -110,8 +111,10 @@ another tab.
 An agent repeats a call without end, from a bug, a confused plan, or an injected
 instruction.
 
-- **In place.** Every command times out: the server clamps the wait to between 1 and 60
-  seconds, 15 by default, so a stalled viewer never holds a call open. Every verb except
+- **In place.** Every command sent to the viewer's tab times out: the server clamps the wait
+  to between 1 and 60 seconds, 15 by default, so a stalled viewer never holds a call open.
+  `open_scan` and `list_volumes` are answered by the server itself, and `pick_scan` waits for
+  the dialog, 290 seconds at most. Every verb except
   `save_view` moves the view, opens a source, or reads state, and repeating one
   accumulates nothing on disk. `save_view` appends to the volume's annotation sidecar.
   That write is capped at 8 MB, and every agent-saved view carries an agent badge, so the
@@ -143,9 +146,9 @@ process, and the scans are all on one machine controlled by one person.
   after they switch it on.
 - Absolute file paths never reach the browser or the agent transcript. The UI shows a display
   label derived from the folder and file names you opened, plus technical geometry.
-- The only disk writes are an app-data folder (`~/.cbctscope`) holding annotation sidecars
-  (labels, world-mm coordinates, HU statistics) and a pointer to the last source opened.
-  Never pixels. Demo mode writes neither.
+- Apart from the snapshots and exports you save, the local app writes only an app-data
+  folder (`~/.cbctscope`) holding annotation sidecars (labels, world-mm coordinates, HU
+  statistics; never pixels) and a pointer to the last source opened. Demo mode writes neither.
 - Exports (PNG stack, NIfTI, STL) are computed in the browser and saved to this machine's
   Downloads folder (the desktop app asks where, starting in Downloads).
 
@@ -169,7 +172,7 @@ scans the JavaScript and TypeScript on pushes to main, on pull requests, and onc
 proposes npm and GitHub Actions updates weekly. Every workflow action is pinned to a full
 commit SHA, and the workflow token is read-only unless a job needs more. No DICOM
 files or scan data have ever been committed. The repository's image content is the
-procedurally generated phantom in `lib/server/phantom.ts` and the interface stills in
+procedurally generated phantom in `lib/shared/phantom.ts` and the interface stills in
 `docs/media/`; a still shows a real scan only with the patient's written consent, after
 de-identification, and never as a soft-tissue surface (the standard is spelled out in
 `AGENTS.md`, hard rule 3).

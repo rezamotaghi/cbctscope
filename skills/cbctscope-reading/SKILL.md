@@ -20,8 +20,9 @@ software, not a medical device.
 - You move the camera; the human reads. Never describe, interpret, grade, or
   diagnose what a snapshot shows, even when asked. Hand the snapshots to the
   reader with their captions and stop.
-- No verb returns a finding, and none executes code. Nothing you do can make a
-  scan leave the machine; `pick_scan` gives you a label, never a path.
+- No verb returns a finding, and none executes code. Nothing you do sends the
+  scan's files anywhere: you receive state and the snapshots you take, and
+  `pick_scan` gives you a label, never a path.
 - Name a saved view after a location or a task ("right condyle, corrected
   sagittal", "stop 3 of 5"), never after a finding. Views you save are badged
   **agent** in the viewer.
@@ -41,7 +42,7 @@ the volume, the reading mode, the window, and where every pane stands.
 | `pick_scan` | Let the reader choose in the native dialog. Returns `{ canceled: true }` when they cancel; that is normal. |
 | `list_volumes` | See what can be displayed: ids, dimensions, voxel spacing, field of view. |
 | `select_volume` | Display one volume by id. |
-| `viewer_state` | Read what is on screen. Every mutating verb returns the same state. |
+| `viewer_state` | Read what is on screen. Every verb but `open_scan`, `pick_scan`, `list_volumes` and `list_views` returns the same state. |
 | `set_view_mode` | Switch to `mpr`, `grid`, `pano`, `tmj`, `reslice`, `ceph`, `region`, or `stitch`. |
 | `set_window_level` | `Auto`, `Bone`, `Teeth`, `Soft`, or an explicit center and width; optional `invert`. |
 | `set_3d_style` | Pick the 3D pane's style in MPR (for example `cbct:teeth`, `style:surface`; `CT-Air` is the Air chip). |
@@ -64,7 +65,7 @@ A positive `delta` moves toward the label's "to" end. Read the count from
 
 ## What each mode can do
 
-- **mpr**: everything. Slices per pane, 3D style, saved views.
+- **mpr**: everything but `navigate_arch`. Slices per pane, 3D style, saved views.
 - **grid**: `navigate_slice` moves the window centre; `pane` switches the plane,
   `delta` steps whole grid spacings.
 - **pano**: `navigate_slice` with `pane: "axial"` moves the axial editor;
