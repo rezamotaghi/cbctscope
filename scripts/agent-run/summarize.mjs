@@ -168,6 +168,8 @@ console.log(
       runs_completed: runs.filter((r) => r.completed).length,
       runs: runs.length,
       calls_per_run: { median: median(calls), min: Math.min(...calls), max: Math.max(...calls) },
+      calls: calls.reduce((n, c) => n + c, 0),
+      snapshots: runs.reduce((n, r) => n + r.snapshots_returned, 0),
       failed_calls: runs.reduce((n, r) => n + r.failed_calls, 0),
       recovered_calls: runs.reduce((n, r) => n + r.recovered_calls, 0),
       wall_s: { median: median(runs.map((r) => r.wall_s)), min: Math.min(...runs.map((r) => r.wall_s)), max: Math.max(...runs.map((r) => r.wall_s)) },
