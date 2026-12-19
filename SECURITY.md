@@ -148,7 +148,7 @@ process, and the scans are all on one machine controlled by one person.
   label derived from the folder and file names you opened, plus technical geometry.
 - Apart from the snapshots and exports you save, the local app writes only an app-data
   folder (`~/.cbctscope`) holding annotation sidecars (labels, world-mm coordinates, HU
-  statistics; never pixels) and a pointer to the last source opened. Demo mode writes neither.
+  statistics; never pixels) and a pointer to the last source opened. Demo mode writes no pointer.
 - Exports (PNG stack, NIfTI, STL) are computed in the browser and saved to this machine's
   Downloads folder (the desktop app asks where, starting in Downloads).
 

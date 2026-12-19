@@ -31,7 +31,7 @@ The viewer writes exactly one folder, the app-data folder `~/.cbctscope`
 - **A source pointer**: the path of the last opened export, so normal mode can
   restore it on the next start.
 
-Demo mode writes neither. Deleting the folder resets the viewer completely
+Demo mode writes no source pointer. Deleting the folder resets the viewer completely
 and touches no scan. Snapshots and exports (chapter 7) are written by your
 browser to Downloads or, in the desktop app, to the folder you choose in its save panel, like any file a web page saves.
 

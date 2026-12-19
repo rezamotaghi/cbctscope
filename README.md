@@ -262,7 +262,7 @@ The safe behavior is the only behavior the software has:
 - Apart from the snapshots and exports you save, the local app writes only an
   app-data folder (`~/.cbctscope`) holding your annotation sidecars (labels,
   world-mm coordinates, HU statistics; never pixels) and a pointer to the last
-  source you opened, so the viewer can restore it. Demo mode writes neither.
+  source you opened, so the viewer can restore it. Demo mode writes no pointer.
 
 ## AI-agent control (MCP)
 
