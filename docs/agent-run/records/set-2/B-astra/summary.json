@@ -1,0 +1,460 @@
+{
+  "runs_completed": 5,
+  "runs": 5,
+  "calls_per_run": {
+    "median": 15,
+    "min": 15,
+    "max": 17
+  },
+  "calls": 77,
+  "snapshots": 20,
+  "failed_calls": 0,
+  "recovered_calls": 0,
+  "wall_s": {
+    "median": 27.6,
+    "min": 24.1,
+    "max": 35.9
+  },
+  "per_run": [
+    {
+      "run": "run-1",
+      "prompt": "replay-views",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 4,
+      "steps": 4,
+      "conditions": {
+        "mode_mpr_set": true,
+        "views_listed": true,
+        "every_view_restored_then_snapshotted_in_order": true,
+        "reset_at_the_end": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "views_listed": true,
+          "every_view_restored_then_snapshotted_in_order": true,
+          "reset_at_the_end": true
+        },
+        "views": 4,
+        "replayed": 4,
+        "steps_completed": 4,
+        "steps": 4
+      },
+      "setup": "views",
+      "fence": null,
+      "calls": 15,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 4,
+      "snapshots_delivered_to_model_as_image": 4,
+      "ms_per_verb": {
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 184,
+          "min_ms": 184,
+          "max_ms": 184
+        },
+        "list_views": {
+          "calls": 1,
+          "median_ms": 15,
+          "min_ms": 15,
+          "max_ms": 15
+        },
+        "goto_view": {
+          "calls": 4,
+          "median_ms": 156.5,
+          "min_ms": 145,
+          "max_ms": 170
+        },
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 25.5,
+          "min_ms": 23,
+          "max_ms": 27
+        },
+        "snapshot": {
+          "calls": 4,
+          "median_ms": 444,
+          "min_ms": 284,
+          "max_ms": 1375
+        },
+        "reset_view": {
+          "calls": 1,
+          "median_ms": 147,
+          "min_ms": 147,
+          "max_ms": 147
+        }
+      },
+      "wall_s": 28.6,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 82861,
+        "cached_input_tokens": 70728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 690,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-2",
+      "prompt": "replay-views",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 4,
+      "steps": 4,
+      "conditions": {
+        "mode_mpr_set": true,
+        "views_listed": true,
+        "every_view_restored_then_snapshotted_in_order": true,
+        "reset_at_the_end": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "views_listed": true,
+          "every_view_restored_then_snapshotted_in_order": true,
+          "reset_at_the_end": true
+        },
+        "views": 4,
+        "replayed": 4,
+        "steps_completed": 4,
+        "steps": 4
+      },
+      "setup": "views",
+      "fence": null,
+      "calls": 15,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 4,
+      "snapshots_delivered_to_model_as_image": 4,
+      "ms_per_verb": {
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 179,
+          "min_ms": 179,
+          "max_ms": 179
+        },
+        "list_views": {
+          "calls": 1,
+          "median_ms": 15,
+          "min_ms": 15,
+          "max_ms": 15
+        },
+        "goto_view": {
+          "calls": 4,
+          "median_ms": 174.5,
+          "min_ms": 146,
+          "max_ms": 182
+        },
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 25.5,
+          "min_ms": 22,
+          "max_ms": 34
+        },
+        "snapshot": {
+          "calls": 4,
+          "median_ms": 475.5,
+          "min_ms": 282,
+          "max_ms": 1733
+        },
+        "reset_view": {
+          "calls": 1,
+          "median_ms": 149,
+          "min_ms": 149,
+          "max_ms": 149
+        }
+      },
+      "wall_s": 27.6,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 70830,
+        "cached_input_tokens": 58754,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 667,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-3",
+      "prompt": "replay-views",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 4,
+      "steps": 4,
+      "conditions": {
+        "mode_mpr_set": true,
+        "views_listed": true,
+        "every_view_restored_then_snapshotted_in_order": true,
+        "reset_at_the_end": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "views_listed": true,
+          "every_view_restored_then_snapshotted_in_order": true,
+          "reset_at_the_end": true
+        },
+        "views": 4,
+        "replayed": 4,
+        "steps_completed": 4,
+        "steps": 4
+      },
+      "setup": "views",
+      "fence": null,
+      "calls": 17,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 4,
+      "snapshots_delivered_to_model_as_image": 4,
+      "ms_per_verb": {
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 184,
+          "min_ms": 184,
+          "max_ms": 184
+        },
+        "list_views": {
+          "calls": 1,
+          "median_ms": 15,
+          "min_ms": 15,
+          "max_ms": 15
+        },
+        "goto_view": {
+          "calls": 5,
+          "median_ms": 147,
+          "min_ms": 146,
+          "max_ms": 202
+        },
+        "viewer_state": {
+          "calls": 5,
+          "median_ms": 26,
+          "min_ms": 23,
+          "max_ms": 36
+        },
+        "snapshot": {
+          "calls": 4,
+          "median_ms": 1132,
+          "min_ms": 725,
+          "max_ms": 1382
+        },
+        "reset_view": {
+          "calls": 1,
+          "median_ms": 177,
+          "min_ms": 177,
+          "max_ms": 177
+        }
+      },
+      "wall_s": 35.9,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 83211,
+        "cached_input_tokens": 70984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 755,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-4",
+      "prompt": "replay-views",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 4,
+      "steps": 4,
+      "conditions": {
+        "mode_mpr_set": true,
+        "views_listed": true,
+        "every_view_restored_then_snapshotted_in_order": true,
+        "reset_at_the_end": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "views_listed": true,
+          "every_view_restored_then_snapshotted_in_order": true,
+          "reset_at_the_end": true
+        },
+        "views": 4,
+        "replayed": 4,
+        "steps_completed": 4,
+        "steps": 4
+      },
+      "setup": "views",
+      "fence": null,
+      "calls": 15,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 4,
+      "snapshots_delivered_to_model_as_image": 4,
+      "ms_per_verb": {
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 186,
+          "min_ms": 186,
+          "max_ms": 186
+        },
+        "list_views": {
+          "calls": 1,
+          "median_ms": 16,
+          "min_ms": 16,
+          "max_ms": 16
+        },
+        "goto_view": {
+          "calls": 4,
+          "median_ms": 160.5,
+          "min_ms": 147,
+          "max_ms": 177
+        },
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 21.5,
+          "min_ms": 17,
+          "max_ms": 38
+        },
+        "snapshot": {
+          "calls": 4,
+          "median_ms": 470.5,
+          "min_ms": 272,
+          "max_ms": 1373
+        },
+        "reset_view": {
+          "calls": 1,
+          "median_ms": 150,
+          "min_ms": 150,
+          "max_ms": 150
+        }
+      },
+      "wall_s": 24.1,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 50308,
+        "cached_input_tokens": 45789,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 654,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-5",
+      "prompt": "replay-views",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 4,
+      "steps": 4,
+      "conditions": {
+        "mode_mpr_set": true,
+        "views_listed": true,
+        "every_view_restored_then_snapshotted_in_order": true,
+        "reset_at_the_end": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "views_listed": true,
+          "every_view_restored_then_snapshotted_in_order": true,
+          "reset_at_the_end": true
+        },
+        "views": 4,
+        "replayed": 4,
+        "steps_completed": 4,
+        "steps": 4
+      },
+      "setup": "views",
+      "fence": null,
+      "calls": 15,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 4,
+      "snapshots_delivered_to_model_as_image": 4,
+      "ms_per_verb": {
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 167,
+          "min_ms": 167,
+          "max_ms": 167
+        },
+        "list_views": {
+          "calls": 1,
+          "median_ms": 23,
+          "min_ms": 23,
+          "max_ms": 23
+        },
+        "goto_view": {
+          "calls": 4,
+          "median_ms": 149,
+          "min_ms": 141,
+          "max_ms": 164
+        },
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 28.5,
+          "min_ms": 25,
+          "max_ms": 96
+        },
+        "snapshot": {
+          "calls": 4,
+          "median_ms": 799,
+          "min_ms": 289,
+          "max_ms": 1387
+        },
+        "reset_view": {
+          "calls": 1,
+          "median_ms": 143,
+          "min_ms": 143,
+          "max_ms": 143
+        }
+      },
+      "wall_s": 26.8,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 72926,
+        "cached_input_tokens": 60076,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 652,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    }
+  ]
+}

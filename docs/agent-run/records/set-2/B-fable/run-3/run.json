@@ -1,0 +1,174 @@
+{
+  "prompt": "replay-views",
+  "model_requested": "claude-fable-5-2",
+  "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+  "worktree_clean": true,
+  "cbctscope_version": "2.1.1",
+  "node": "v26.8.2",
+  "platform": "darwin arm64",
+  "host": "2.1.291 (Claude Code)",
+  "verbs_permitted": [
+    "list_volumes",
+    "select_volume",
+    "viewer_state",
+    "set_view_mode",
+    "set_window_level",
+    "set_3d_style",
+    "navigate_slice",
+    "navigate_arch",
+    "reset_view",
+    "save_view",
+    "list_views",
+    "goto_view",
+    "snapshot"
+  ],
+  "time_limit_s": 1200,
+  "browser": "headless Chromium 156.0.8078.4, software WebGL (SwiftShader), viewport 1600x1000",
+  "setup": {
+    "name": "views",
+    "views": [
+      {
+        "id": "view-mxu9gtx2",
+        "name": "stop 1",
+        "by": "agent"
+      },
+      {
+        "id": "view-mxu9gucb",
+        "name": "stop 2",
+        "by": "agent"
+      },
+      {
+        "id": "view-mxu9gujy",
+        "name": "stop 3",
+        "by": "agent"
+      },
+      {
+        "id": "view-mxu9guvc",
+        "name": "stop 4",
+        "by": "agent"
+      }
+    ]
+  },
+  "host_name": "claude",
+  "host_arguments": [
+    "-p",
+    "<prompt.txt>",
+    "--model",
+    "claude-fable-5-2",
+    "--restricted",
+    "--strict-mcp-config",
+    "--mcp-config",
+    "<mcp config>",
+    "--tools",
+    "",
+    "--allowedTools",
+    "mcp__cbctscope__list_volumes",
+    "mcp__cbctscope__select_volume",
+    "mcp__cbctscope__viewer_state",
+    "mcp__cbctscope__set_view_mode",
+    "mcp__cbctscope__set_window_level",
+    "mcp__cbctscope__set_3d_style",
+    "mcp__cbctscope__navigate_slice",
+    "mcp__cbctscope__navigate_arch",
+    "mcp__cbctscope__reset_view",
+    "mcp__cbctscope__save_view",
+    "mcp__cbctscope__list_views",
+    "mcp__cbctscope__goto_view",
+    "mcp__cbctscope__snapshot",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "stream-json",
+    "--verbose"
+  ],
+  "started": "2026-12-19T10:15:15.808Z",
+  "model": "claude-fable-5-2",
+  "host_tools": [
+    "mcp__cbctscope__goto_view",
+    "mcp__cbctscope__list_views",
+    "mcp__cbctscope__list_volumes",
+    "mcp__cbctscope__navigate_arch",
+    "mcp__cbctscope__navigate_slice",
+    "mcp__cbctscope__open_scan",
+    "mcp__cbctscope__pick_scan",
+    "mcp__cbctscope__reset_view",
+    "mcp__cbctscope__save_view",
+    "mcp__cbctscope__select_volume",
+    "mcp__cbctscope__set_3d_style",
+    "mcp__cbctscope__set_view_mode",
+    "mcp__cbctscope__set_window_level",
+    "mcp__cbctscope__snapshot",
+    "mcp__cbctscope__viewer_state"
+  ],
+  "host_permission_mode": "default",
+  "host_mcp_servers": [
+    {
+      "name": "cbctscope",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "duration_ms": 18005,
+    "duration_api_ms": 14119,
+    "num_turns": 12,
+    "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 19499,
+      "cache_read_input_tokens": 55306,
+      "output_tokens": 1191,
+      "output_tokens_details": {
+        "thinking_tokens": 115
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 19499,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 592,
+          "cache_read_input_tokens": 11746,
+          "cache_creation_input_tokens": 13336,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 13336
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-fable-5-2": {
+        "inputTokens": 14,
+        "outputTokens": 1191,
+        "cacheReadInputTokens": 55306,
+        "cacheCreationInputTokens": 19499,
+        "webSearchRequests": 0,
+        "costUSD": 0.3707972,
+        "contextWindow": 200000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 115,
+        "canonicalModel": "claude-fable-5-2",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "list_price_usd": 0.3707972,
+    "permission_denials": [],
+    "final_text": "All four saved views were replayed and snapshotted, and the view was reset at the end. The snapshots came back without a one-line caption, only the viewer state, so the \"caption\" below is that state.\n\nEvery snapshot shares: volume \"Geometric test phantom\" (`demo_cbc70de0f00d`), MPR mode, window C 1000 / W 4000 (auto), not inverted, gamma 1, 3D style `style:surface`.\n\n| # | Name | Saved by | View id | Axial (S→I) | Sagittal (R→L) | Coronal (P→A) |\n|---|------|----------|---------|-------------|----------------|---------------|\n| 1 | stop 1 | agent | `view-mxu9gtx2` | index 40 of 200 | index 128 of 256 | index 127 of 256 |\n| 2 | stop 2 | agent | `view-mxu9gucb` | index 150 of 200 | index 128 of 256 | index 127 of 256 |\n| 3 | stop 3 | agent | `view-mxu9gujy` | index 150 of 200 | index 70 of 256 | index 127 of 256 |\n| 4 | stop 4 | agent | `view-mxu9guvc` | index 150 of 200 | index 70 of 256 | index 180 of 256 |\n\nSlice indices are 0-based.\n\nThe state has no field naming the active view, so I confirmed each restore from the slice positions `goto_view` returned, which matched the snapshot taken after it.\n\nAfter `reset_view` the state reads axial 99 of 200, sagittal 128 of 256, coronal 127 of 256, with the window unchanged."
+  },
+  "host_exit": 0,
+  "wall_ms": 19099,
+  "ended": "2026-12-19T10:15:34.907Z"
+}

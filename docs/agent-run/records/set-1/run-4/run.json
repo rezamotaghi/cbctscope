@@ -1,0 +1,148 @@
+{
+  "prompt": "mpr-survey",
+  "model_requested": "claude-fable-5-2",
+  "commit": "506acd98fba0de819b580c598ed99fd35ca12618",
+  "worktree_clean": true,
+  "cbctscope_version": "2.1.1",
+  "node": "v26.8.2",
+  "platform": "darwin arm64",
+  "host": "2.1.291 (Claude Code)",
+  "verbs_permitted": [
+    "list_volumes",
+    "select_volume",
+    "viewer_state",
+    "set_view_mode",
+    "set_window_level",
+    "set_3d_style",
+    "navigate_slice",
+    "navigate_arch",
+    "reset_view",
+    "save_view",
+    "list_views",
+    "goto_view",
+    "snapshot"
+  ],
+  "time_limit_s": 1200,
+  "browser": "headless Chromium 156.0.8078.4, software WebGL (SwiftShader), viewport 1600x1000",
+  "host_arguments": [
+    "-p",
+    "<prompt.txt>",
+    "--model",
+    "claude-fable-5-2",
+    "--restricted",
+    "--strict-mcp-config",
+    "--mcp-config",
+    "<mcp config>",
+    "--tools",
+    "",
+    "--allowedTools",
+    "mcp__cbctscope__list_volumes",
+    "mcp__cbctscope__select_volume",
+    "mcp__cbctscope__viewer_state",
+    "mcp__cbctscope__set_view_mode",
+    "mcp__cbctscope__set_window_level",
+    "mcp__cbctscope__set_3d_style",
+    "mcp__cbctscope__navigate_slice",
+    "mcp__cbctscope__navigate_arch",
+    "mcp__cbctscope__reset_view",
+    "mcp__cbctscope__save_view",
+    "mcp__cbctscope__list_views",
+    "mcp__cbctscope__goto_view",
+    "mcp__cbctscope__snapshot",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "stream-json",
+    "--verbose"
+  ],
+  "started": "2026-12-19T09:40:50.324Z",
+  "model": "claude-fable-5-2",
+  "host_tools": [
+    "mcp__cbctscope__goto_view",
+    "mcp__cbctscope__list_views",
+    "mcp__cbctscope__list_volumes",
+    "mcp__cbctscope__navigate_arch",
+    "mcp__cbctscope__navigate_slice",
+    "mcp__cbctscope__open_scan",
+    "mcp__cbctscope__pick_scan",
+    "mcp__cbctscope__reset_view",
+    "mcp__cbctscope__save_view",
+    "mcp__cbctscope__select_volume",
+    "mcp__cbctscope__set_3d_style",
+    "mcp__cbctscope__set_view_mode",
+    "mcp__cbctscope__set_window_level",
+    "mcp__cbctscope__snapshot",
+    "mcp__cbctscope__viewer_state"
+  ],
+  "host_permission_mode": "default",
+  "host_mcp_servers": [
+    {
+      "name": "cbctscope",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "duration_ms": 40681,
+    "duration_api_ms": 35028,
+    "num_turns": 37,
+    "usage": {
+      "input_tokens": 16,
+      "cache_creation_input_tokens": 69622,
+      "cache_read_input_tokens": 118729,
+      "output_tokens": 3464,
+      "output_tokens_details": {
+        "thinking_tokens": 231
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 69622,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 1247,
+          "cache_read_input_tokens": 49985,
+          "cache_creation_input_tokens": 25304,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 25304
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-fable-5-2": {
+        "inputTokens": 16,
+        "outputTokens": 3464,
+        "cacheReadInputTokens": 118729,
+        "cacheCreationInputTokens": 69622,
+        "webSearchRequests": 0,
+        "costUSD": 1.2763858,
+        "contextWindow": 200000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 231,
+        "canonicalModel": "claude-fable-5-2",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "list_price_usd": 1.2763858,
+    "permission_denials": [],
+    "final_text": "The MPR survey is complete: 16 snapshots of the \"Geometric test phantom\" volume (`demo_cbc70de0f00d`), all in MPR mode with the Bone window (center 700 / width 4000), no inversion, 3D style surface.\n\nThe snapshot tool returned the viewer state with each image rather than a separate caption line, so the captions below are taken from that state. Indices are 0-based, in each pane's own count.\n\n| # | Stop | Caption (viewer state at capture) |\n|---|------|-----------------------------------|\n| 1 | Axial 1/5 | axial 0/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n| 2 | Axial 2/5 | axial 50/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n| 3 | Axial 3/5 | axial 100/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n| 4 | Axial 4/5 | axial 149/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n| 5 | Axial 5/5 | axial 199/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n| 6 | Sagittal 1/5 | axial 199/200 S→I · sagittal 0/256 R→L · coronal 127/256 P→A |\n| 7 | Sagittal 2/5 | axial 199/200 S→I · sagittal 64/256 R→L · coronal 127/256 P→A |\n| 8 | Sagittal 3/5 | axial 199/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n| 9 | Sagittal 4/5 | axial 199/200 S→I · sagittal 191/256 R→L · coronal 127/256 P→A |\n| 10 | Sagittal 5/5 | axial 199/200 S→I · sagittal 255/256 R→L · coronal 127/256 P→A |\n| 11 | Coronal 1/5 | axial 199/200 S→I · sagittal 255/256 R→L · coronal 0/256 P→A |\n| 12 | Coronal 2/5 | axial 199/200 S→I · sagittal 255/256 R→L · coronal 64/256 P→A |\n| 13 | Coronal 3/5 | axial 199/200 S→I · sagittal 255/256 R→L · coronal 128/256 P→A |\n| 14 | Coronal 4/5 | axial 199/200 S→I · sagittal 255/256 R→L · coronal 191/256 P→A |\n| 15 | Coronal 5/5 | axial 199/200 S→I · sagittal 255/256 R→L · coronal 255/256 P→A |\n| 16 | Final orthogonal layout (after `reset_view`) | axial 99/200 S→I · sagittal 128/256 R→L · coronal 127/256 P→A |\n\n- **Spacing:** the evenly spaced positions were rounded to whole slices, giving 0, 50, 100, 149, 199 for axial and 0, 64, 128, 191, 255 for sagittal and coronal.\n- **Other panes:** each pane's sweep left the other panes where the previous sweep ended, so snapshots 6–15 show the axial pane at its last slice (199), and 11–15 also show sagittal at its last slice (255).\n- **Final view:** the closing `reset_view` (without `full`) returned the slices to their centers and kept the Bone window."
+  },
+  "host_exit": 0,
+  "wall_ms": 41517,
+  "ended": "2026-12-19T09:41:31.841Z"
+}

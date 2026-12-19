@@ -1,0 +1,735 @@
+{
+  "runs_completed": 5,
+  "runs": 5,
+  "calls_per_run": {
+    "median": 39,
+    "min": 39,
+    "max": 40
+  },
+  "calls": 196,
+  "snapshots": 80,
+  "failed_calls": 0,
+  "recovered_calls": 0,
+  "wall_s": {
+    "median": 32.7,
+    "min": 28.6,
+    "max": 38.5
+  },
+  "per_run": [
+    {
+      "run": "run-1",
+      "prompt": "mpr-survey",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 6,
+      "steps": 6,
+      "conditions": {
+        "mode_mpr_set": true,
+        "full_reset_done": true,
+        "bone_window_set": true,
+        "sixteen_snapshots": true,
+        "every_pane_at_five_stops": true,
+        "final_snapshot_after_reset": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "full_reset_done": true,
+          "bone_window_set": true,
+          "sixteen_snapshots": true,
+          "every_pane_at_five_stops": true,
+          "final_snapshot_after_reset": true
+        },
+        "panes": {
+          "axial": {
+            "count": 200,
+            "targets": [
+              0,
+              50,
+              100,
+              149,
+              199
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "sagittal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "coronal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "steps_completed": 6,
+        "steps": 6
+      },
+      "setup": null,
+      "fence": null,
+      "calls": 39,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 16,
+      "snapshots_delivered_to_model_as_image": 16,
+      "ms_per_verb": {
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 19.5,
+          "min_ms": 11,
+          "max_ms": 521
+        },
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 137,
+          "min_ms": 137,
+          "max_ms": 137
+        },
+        "reset_view": {
+          "calls": 2,
+          "median_ms": 357,
+          "min_ms": 138,
+          "max_ms": 576
+        },
+        "set_window_level": {
+          "calls": 1,
+          "median_ms": 175,
+          "min_ms": 175,
+          "max_ms": 175
+        },
+        "navigate_slice": {
+          "calls": 15,
+          "median_ms": 138,
+          "min_ms": 136,
+          "max_ms": 150
+        },
+        "snapshot": {
+          "calls": 16,
+          "median_ms": 223,
+          "min_ms": 212,
+          "max_ms": 1320
+        }
+      },
+      "wall_s": 32.7,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 70970,
+        "cached_input_tokens": 33743,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 750,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-2",
+      "prompt": "mpr-survey",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 6,
+      "steps": 6,
+      "conditions": {
+        "mode_mpr_set": true,
+        "full_reset_done": true,
+        "bone_window_set": true,
+        "sixteen_snapshots": true,
+        "every_pane_at_five_stops": true,
+        "final_snapshot_after_reset": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "full_reset_done": true,
+          "bone_window_set": true,
+          "sixteen_snapshots": true,
+          "every_pane_at_five_stops": true,
+          "final_snapshot_after_reset": true
+        },
+        "panes": {
+          "axial": {
+            "count": 200,
+            "targets": [
+              0,
+              50,
+              100,
+              149,
+              199
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "sagittal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "coronal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "steps_completed": 6,
+        "steps": 6
+      },
+      "setup": null,
+      "fence": null,
+      "calls": 39,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 16,
+      "snapshots_delivered_to_model_as_image": 16,
+      "ms_per_verb": {
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 26,
+          "min_ms": 12,
+          "max_ms": 531
+        },
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 149,
+          "min_ms": 149,
+          "max_ms": 149
+        },
+        "reset_view": {
+          "calls": 2,
+          "median_ms": 357,
+          "min_ms": 174,
+          "max_ms": 540
+        },
+        "set_window_level": {
+          "calls": 1,
+          "median_ms": 153,
+          "min_ms": 153,
+          "max_ms": 153
+        },
+        "navigate_slice": {
+          "calls": 15,
+          "median_ms": 137,
+          "min_ms": 135,
+          "max_ms": 159
+        },
+        "snapshot": {
+          "calls": 16,
+          "median_ms": 219,
+          "min_ms": 204,
+          "max_ms": 1389
+        }
+      },
+      "wall_s": 35.7,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 83697,
+        "cached_input_tokens": 46536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 778,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-3",
+      "prompt": "mpr-survey",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 6,
+      "steps": 6,
+      "conditions": {
+        "mode_mpr_set": true,
+        "full_reset_done": true,
+        "bone_window_set": true,
+        "sixteen_snapshots": true,
+        "every_pane_at_five_stops": true,
+        "final_snapshot_after_reset": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "full_reset_done": true,
+          "bone_window_set": true,
+          "sixteen_snapshots": true,
+          "every_pane_at_five_stops": true,
+          "final_snapshot_after_reset": true
+        },
+        "panes": {
+          "axial": {
+            "count": 200,
+            "targets": [
+              0,
+              50,
+              100,
+              149,
+              199
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "sagittal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "coronal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "steps_completed": 6,
+        "steps": 6
+      },
+      "setup": null,
+      "fence": null,
+      "calls": 39,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 16,
+      "snapshots_delivered_to_model_as_image": 16,
+      "ms_per_verb": {
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 18,
+          "min_ms": 11,
+          "max_ms": 530
+        },
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 156,
+          "min_ms": 156,
+          "max_ms": 156
+        },
+        "reset_view": {
+          "calls": 2,
+          "median_ms": 143,
+          "min_ms": 141,
+          "max_ms": 145
+        },
+        "set_window_level": {
+          "calls": 1,
+          "median_ms": 148,
+          "min_ms": 148,
+          "max_ms": 148
+        },
+        "navigate_slice": {
+          "calls": 15,
+          "median_ms": 137,
+          "min_ms": 136,
+          "max_ms": 145
+        },
+        "snapshot": {
+          "calls": 16,
+          "median_ms": 222,
+          "min_ms": 212,
+          "max_ms": 1249
+        }
+      },
+      "wall_s": 32.5,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 86989,
+        "cached_input_tokens": 48222,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 674,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-4",
+      "prompt": "mpr-survey",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 6,
+      "steps": 6,
+      "conditions": {
+        "mode_mpr_set": true,
+        "full_reset_done": true,
+        "bone_window_set": true,
+        "sixteen_snapshots": true,
+        "every_pane_at_five_stops": true,
+        "final_snapshot_after_reset": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "full_reset_done": true,
+          "bone_window_set": true,
+          "sixteen_snapshots": true,
+          "every_pane_at_five_stops": true,
+          "final_snapshot_after_reset": true
+        },
+        "panes": {
+          "axial": {
+            "count": 200,
+            "targets": [
+              0,
+              50,
+              100,
+              149,
+              199
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "sagittal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "coronal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "steps_completed": 6,
+        "steps": 6
+      },
+      "setup": null,
+      "fence": null,
+      "calls": 40,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 16,
+      "snapshots_delivered_to_model_as_image": 16,
+      "ms_per_verb": {
+        "viewer_state": {
+          "calls": 5,
+          "median_ms": 23,
+          "min_ms": 11,
+          "max_ms": 551
+        },
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 152,
+          "min_ms": 152,
+          "max_ms": 152
+        },
+        "reset_view": {
+          "calls": 2,
+          "median_ms": 361.5,
+          "min_ms": 187,
+          "max_ms": 536
+        },
+        "set_window_level": {
+          "calls": 1,
+          "median_ms": 139,
+          "min_ms": 139,
+          "max_ms": 139
+        },
+        "navigate_slice": {
+          "calls": 15,
+          "median_ms": 136,
+          "min_ms": 134,
+          "max_ms": 147
+        },
+        "snapshot": {
+          "calls": 16,
+          "median_ms": 222,
+          "min_ms": 211,
+          "max_ms": 1299
+        }
+      },
+      "wall_s": 38.5,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 111952,
+        "cached_input_tokens": 73959,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 733,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    },
+    {
+      "run": "run-5",
+      "prompt": "mpr-survey",
+      "host": "codex-cli 0.179.0-alpha.5.1",
+      "model": "gpt-6.3-astra",
+      "model_named_by": "the request (this host does not name the model in its events)",
+      "commit": "7d89e803ea6f1a759c6b7da7543de7b3489de742",
+      "worktree_clean": true,
+      "cbctscope_version": "2.1.1",
+      "completed": true,
+      "host_ended_well": true,
+      "steps_completed": 6,
+      "steps": 6,
+      "conditions": {
+        "mode_mpr_set": true,
+        "full_reset_done": true,
+        "bone_window_set": true,
+        "sixteen_snapshots": true,
+        "every_pane_at_five_stops": true,
+        "final_snapshot_after_reset": true
+      },
+      "detail": {
+        "conditions": {
+          "mode_mpr_set": true,
+          "full_reset_done": true,
+          "bone_window_set": true,
+          "sixteen_snapshots": true,
+          "every_pane_at_five_stops": true,
+          "final_snapshot_after_reset": true
+        },
+        "panes": {
+          "axial": {
+            "count": 200,
+            "targets": [
+              0,
+              50,
+              100,
+              149,
+              199
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "sagittal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          "coronal": {
+            "count": 256,
+            "targets": [
+              0,
+              64,
+              128,
+              191,
+              255
+            ],
+            "reached": [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "steps_completed": 6,
+        "steps": 6
+      },
+      "setup": null,
+      "fence": null,
+      "calls": 39,
+      "failed_calls": 0,
+      "failed": [],
+      "recovered_calls": 0,
+      "snapshots_returned": 16,
+      "snapshots_delivered_to_model_as_image": 16,
+      "ms_per_verb": {
+        "viewer_state": {
+          "calls": 4,
+          "median_ms": 11.5,
+          "min_ms": 11,
+          "max_ms": 540
+        },
+        "set_view_mode": {
+          "calls": 1,
+          "median_ms": 154,
+          "min_ms": 154,
+          "max_ms": 154
+        },
+        "reset_view": {
+          "calls": 2,
+          "median_ms": 181,
+          "min_ms": 153,
+          "max_ms": 209
+        },
+        "set_window_level": {
+          "calls": 1,
+          "median_ms": 175,
+          "min_ms": 175,
+          "max_ms": 175
+        },
+        "navigate_slice": {
+          "calls": 15,
+          "median_ms": 137,
+          "min_ms": 134,
+          "max_ms": 143
+        },
+        "snapshot": {
+          "calls": 16,
+          "median_ms": 225,
+          "min_ms": 197,
+          "max_ms": 1222
+        }
+      },
+      "wall_s": 28.6,
+      "host_turns": null,
+      "usage": {
+        "input_tokens": 52009,
+        "cached_input_tokens": 46495,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 590,
+        "reasoning_output_tokens": 0
+      },
+      "list_price_usd": null
+    }
+  ]
+}

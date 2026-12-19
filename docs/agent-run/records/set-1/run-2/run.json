@@ -1,0 +1,148 @@
+{
+  "prompt": "mpr-survey",
+  "model_requested": "claude-fable-5-2",
+  "commit": "506acd98fba0de819b580c598ed99fd35ca12618",
+  "worktree_clean": true,
+  "cbctscope_version": "2.1.1",
+  "node": "v26.8.2",
+  "platform": "darwin arm64",
+  "host": "2.1.291 (Claude Code)",
+  "verbs_permitted": [
+    "list_volumes",
+    "select_volume",
+    "viewer_state",
+    "set_view_mode",
+    "set_window_level",
+    "set_3d_style",
+    "navigate_slice",
+    "navigate_arch",
+    "reset_view",
+    "save_view",
+    "list_views",
+    "goto_view",
+    "snapshot"
+  ],
+  "time_limit_s": 1200,
+  "browser": "headless Chromium 156.0.8078.4, software WebGL (SwiftShader), viewport 1600x1000",
+  "host_arguments": [
+    "-p",
+    "<prompt.txt>",
+    "--model",
+    "claude-fable-5-2",
+    "--restricted",
+    "--strict-mcp-config",
+    "--mcp-config",
+    "<mcp config>",
+    "--tools",
+    "",
+    "--allowedTools",
+    "mcp__cbctscope__list_volumes",
+    "mcp__cbctscope__select_volume",
+    "mcp__cbctscope__viewer_state",
+    "mcp__cbctscope__set_view_mode",
+    "mcp__cbctscope__set_window_level",
+    "mcp__cbctscope__set_3d_style",
+    "mcp__cbctscope__navigate_slice",
+    "mcp__cbctscope__navigate_arch",
+    "mcp__cbctscope__reset_view",
+    "mcp__cbctscope__save_view",
+    "mcp__cbctscope__list_views",
+    "mcp__cbctscope__goto_view",
+    "mcp__cbctscope__snapshot",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "stream-json",
+    "--verbose"
+  ],
+  "started": "2026-12-19T09:39:15.350Z",
+  "model": "claude-fable-5-2",
+  "host_tools": [
+    "mcp__cbctscope__goto_view",
+    "mcp__cbctscope__list_views",
+    "mcp__cbctscope__list_volumes",
+    "mcp__cbctscope__navigate_arch",
+    "mcp__cbctscope__navigate_slice",
+    "mcp__cbctscope__open_scan",
+    "mcp__cbctscope__pick_scan",
+    "mcp__cbctscope__reset_view",
+    "mcp__cbctscope__save_view",
+    "mcp__cbctscope__select_volume",
+    "mcp__cbctscope__set_3d_style",
+    "mcp__cbctscope__set_view_mode",
+    "mcp__cbctscope__set_window_level",
+    "mcp__cbctscope__snapshot",
+    "mcp__cbctscope__viewer_state"
+  ],
+  "host_permission_mode": "default",
+  "host_mcp_servers": [
+    {
+      "name": "cbctscope",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "duration_ms": 31492,
+    "duration_api_ms": 27405,
+    "num_turns": 38,
+    "usage": {
+      "input_tokens": 6,
+      "cache_creation_input_tokens": 69699,
+      "cache_read_input_tokens": 18400,
+      "output_tokens": 2958,
+      "output_tokens_details": {
+        "thinking_tokens": 235
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 69699,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 915,
+          "cache_read_input_tokens": 6523,
+          "cache_creation_input_tokens": 68843,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 68843
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-fable-5-2": {
+        "inputTokens": 6,
+        "outputTokens": 2958,
+        "cacheReadInputTokens": 18400,
+        "cacheCreationInputTokens": 69699,
+        "webSearchRequests": 0,
+        "costUSD": 1.237232,
+        "contextWindow": 200000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 235,
+        "canonicalModel": "claude-fable-5-2",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "list_price_usd": 1.237232,
+    "permission_denials": [],
+    "final_text": "The MPR survey is complete: 16 snapshots of the volume \"Geometric test phantom\" (`demo_cbc70de0f00d`), which was already selected.\n\nThe snapshot tool returned no separate caption line, only the viewer state with each image, so the captions below are built from that state. Common to every snapshot: MPR mode, Bone window (center 700 / width 4000), not inverted, gamma 1, 3D style surface.\n\n| # | Pane stepped | Axial (S→I, of 200) | Sagittal (R→L, of 256) | Coronal (P→A, of 256) |\n|---|---|---|---|---|\n| 1 | axial | index 0 | 128 | 127 |\n| 2 | axial | index 50 | 128 | 127 |\n| 3 | axial | index 100 | 128 | 127 |\n| 4 | axial | index 149 | 128 | 127 |\n| 5 | axial | index 199 | 128 | 127 |\n| 6 | sagittal | 199 | index 0 | 127 |\n| 7 | sagittal | 199 | index 64 | 127 |\n| 8 | sagittal | 199 | index 128 | 127 |\n| 9 | sagittal | 199 | index 191 | 127 |\n| 10 | sagittal | 199 | index 255 | 127 |\n| 11 | coronal | 199 | 255 | index 0 |\n| 12 | coronal | 199 | 255 | index 64 |\n| 13 | coronal | 199 | 255 | index 128 |\n| 14 | coronal | 199 | 255 | index 191 |\n| 15 | coronal | 199 | 255 | index 255 |\n| 16 | final, after `reset_view` | 99 | 128 | 127 |\n\nIndices are 0-based, so the on-screen label number is the index plus 1. The other panes stayed where the previous sweep left them, which is why snapshots 6–15 show the axial pane at its last slice and 11–15 show the sagittal pane at its last slice.\n\nThe snapshots are handed over for your reading."
+  },
+  "host_exit": 0,
+  "wall_ms": 32362,
+  "ended": "2026-12-19T09:39:47.712Z"
+}
