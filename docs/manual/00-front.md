@@ -8,8 +8,8 @@ the camera, the human reads.
 
 | | |
 |---|---|
-| Software version | 2.1.1 |
-| Manual revision | November 2026 |
+| Software version | 2.1.2 |
+| Manual revision | December 2026 |
 | Author | Dr. Reza Motaghi, oral and maxillofacial radiologist |
 | Project page | <https://github.com/rezamotaghi/cbctscope> |
 | Contact | <https://rezamotaghi.com/contact> |
