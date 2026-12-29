@@ -35,6 +35,9 @@ export const CONCEPT_DOI = '10.5281/zenodo.21431452';
 /** the author's registered protocol for grading AI-written radiograph reports: linked from the About page's author paragraph only */
 export const RADIGRADE_URL = 'https://radigrade.com';
 
+/** Penman, other software by the author: linked from one line of the About page only */
+export const PENMAN_URL = 'https://usepenman.com';
+
 /** the share image, rendered by scripts/og.mjs into public/og-card.png: the site's pages and the manual's name it */
 export const OG_IMAGE = Object.freeze({ path: '/og-card.png', width: 1200, height: 630 });
 

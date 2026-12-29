@@ -18,7 +18,7 @@ export const STILLS_URL = `${REPO_URL}#the-interface-at-a-glance`;
 export const LICENSE_URL = `${REPO_URL}/blob/main/LICENSE`;
 
 /** the author's own site, and his page on this project (CITATION.cff names the site) */
-export { AUTHOR_PROJECT_URL, AUTHOR_URL, RADIGRADE_URL } from './siteAddress.mjs';
+export { AUTHOR_PROJECT_URL, AUTHOR_URL, PENMAN_URL, RADIGRADE_URL } from './siteAddress.mjs';
 
 /** the author's ORCID record, as CITATION.cff states it, and his GitHub profile, as REPO_URL shows it */
 export const AUTHOR_ORCID = 'https://orcid.org/0009-0005-3194-1879';

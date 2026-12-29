@@ -178,6 +178,16 @@ describe.skipIf(!built)('the exported site', () => {
     expect(radigrade[0].target).toBe('_blank');
     expect(radigrade[0].rel).toBe('noopener noreferrer');
     expect(hrefs(html).filter((h) => h.includes('radigrade'))).toEqual(['https://radigrade.com']);
+    // the line on the author's other software: a paragraph of its own between the author's and the citation's sections
+    const also = 'From the same maker: Penman, software that drafts the treatment plan from your radiograph findings.';
+    const flat = flatText(html);
+    expect(flat).toContain(also);
+    expect(flat.indexOf(also)).toBeGreaterThan(flat.indexOf('0009-0005-3194-1879'));
+    expect(flat.indexOf(also)).toBeLessThan(flat.indexOf('How to cite it'));
+    expect(/<p class="site-also">[\s\S]*?<\/p>/.exec(html)?.[0]).not.toMatch(/radigrade/i);
+    const penman = anchorsNamed(html, 'Penman');
+    expect(penman.map((a) => [a.href, a.target, a.rel])).toEqual([['https://usepenman.com', '_blank', 'noopener noreferrer']]);
+    expect(hrefs(html).filter((h) => h.includes('penman'))).toEqual(['https://usepenman.com']);
     expect(text).not.toContain('his own site');
     const links = hrefs(html);
     for (const h of ['https://rezamotaghi.com', 'legal', 'manual/index.html', 'online-cbct-viewer', 'https://github.com/rezamotaghi/cbctscope', 'https://github.com/rezamotaghi/cbctscope/blob/main/LICENSE']) {
@@ -304,6 +314,13 @@ describe.skipIf(!built)('the exported site', () => {
     for (const { file } of sitePages(out)) {
       if (file === 'about.html') continue;
       expect(read(file), file).not.toMatch(/radigrade/i);
+    }
+  });
+
+  it('Penman is named on the About page only', () => {
+    for (const { file } of sitePages(out)) {
+      if (file === 'about.html') continue;
+      expect(read(file), file).not.toMatch(/penman/i);
     }
   });
 

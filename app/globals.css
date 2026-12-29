@@ -540,6 +540,10 @@ body > div.site-intro {
 .site ul {
   margin: 0 0 12px;
 }
+/* a line that stands apart from the section above it, at a heading's distance */
+.site p.site-also {
+  margin-top: 28px;
+}
 .site-nav,
 .site-foot {
   display: flex;

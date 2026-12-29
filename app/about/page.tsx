@@ -1,10 +1,10 @@
-// /about: what CBCTScope is, who made it, how to cite it, the licence, the privacy summary,
-// and links to the manual, the questions and answers page and the source. Static; the citation
-// is read from CITATION.cff at build time. Plain prose (docs/posture.md: the first sentence names the viewer and its author).
+// /about: what CBCTScope is, who made it, a line of its own on the author's other software, how
+// to cite it, the licence, the privacy summary, and links to the manual, the questions and
+// answers page and the source. Static; the citation is read from CITATION.cff at build time. Plain prose (docs/posture.md: the first sentence names the viewer and its author).
 import CitationBlock from '@/components/CitationBlock';
 import SitePage from '@/components/SitePage';
 import { jsonLdText, softwareJsonLd } from '@/components/jsonLd';
-import { AUTHOR_ORCID, AUTHOR_URL, LICENSE_URL, RADIGRADE_URL, REPO_URL } from '@/components/links';
+import { AUTHOR_ORCID, AUTHOR_URL, LICENSE_URL, PENMAN_URL, RADIGRADE_URL, REPO_URL } from '@/components/links';
 import { pageMetadata } from '@/components/siteMeta';
 import { ABOUT_DESCRIPTION, ABOUT_LEAD, ABOUT_TITLE } from '@/components/sitePages';
 import { readCitation } from '@/lib/server/citation';
@@ -51,6 +51,13 @@ export default function About() {
           0009-0005-3194-1879
         </a>
         .
+      </p>
+      <p className="site-also">
+        From the same maker:{' '}
+        <a href={PENMAN_URL} target="_blank" rel="noopener noreferrer">
+          Penman
+        </a>
+        , software that drafts the treatment plan from your radiograph findings.
       </p>
 
       <h2 id="cite">How to cite it</h2>

@@ -22,6 +22,7 @@ const ALLOWED = new Set([
   'https://orcid.org/0009-0005-3194-1879', // AUTHOR_ORCID (CITATION.cff)
   'https://github.com/rezamotaghi', // AUTHOR_GITHUB (the repository's owner)
   'https://radigrade.com', // RADIGRADE_URL: linked from the About page's author paragraph only
+  'https://usepenman.com', // PENMAN_URL: linked from one line of the About page only
   'https://doi.org/', // DOI_RESOLVER: the citation's DOI as a link
   'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', // GITHUB_PRIVACY_URL
   'https://vercel.com/legal/privacy-policy', // VERCEL_PRIVACY_URL
@@ -43,6 +44,7 @@ const LINK_CONSTANTS = [
   'AUTHOR_ORCID',
   'AUTHOR_GITHUB',
   'RADIGRADE_URL',
+  'PENMAN_URL',
   'DOI_RESOLVER',
   'GITHUB_PRIVACY_URL',
   'VERCEL_PRIVACY_URL',
