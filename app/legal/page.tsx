@@ -55,8 +55,7 @@ export default function Legal() {
       <p>
         The optional agent is off until you switch it on. When you do, your prompts, snapshots of the view and the
         viewer&apos;s state go directly from your browser to the model provider you chose, under your own account with that
-        provider, or to a model server on your own computer; this site receives nothing. The state includes the scan&apos;s
-        display label, built from the names of the folder and file you opened, and the names of your saved views.
+        provider, or to a model server on your own computer; this site receives nothing.
       </p>
       <p>
         Under the GDPR you have the right of access, rectification, erasure, restriction of processing, data portability and
