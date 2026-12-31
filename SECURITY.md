@@ -144,7 +144,7 @@ process, and the scans are all on one machine controlled by one person.
 - The local app and the desktop app: no telemetry, no analytics, no outbound network calls,
   except the requests of the opt-in in-page agent to the model provider or loopback model server the clinician chose,
   after they switch it on.
-- Absolute file paths never reach the browser or the agent transcript. The UI shows a display
+- The viewer gives no absolute file path to the browser or to an agent. The UI shows a display
   label derived from the folder and file names you opened, plus technical geometry.
 - Apart from the snapshots and exports you save, the local app writes only an app-data
   folder (`~/.cbctscope`) holding annotation sidecars (labels, world-mm coordinates, HU

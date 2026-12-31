@@ -3,7 +3,7 @@
 //
 // Scope (the MDR fence): every tool is clinical NAVIGATION or VISUALIZATION: open a scan,
 // pick a volume, set the window, switch reading mode, move through slices, restore a saved
-// view, take a snapshot. No tool returns findings, measurements-as-conclusions, or
+// view, take a snapshot. No tool returns findings or
 // diagnoses, and there is no code execution: the agent moves the camera, the human reads.
 // Resources expose the same state read-only; prompts are navigation choreographies
 // distilled from the reading guides. See docs/mcp.md.

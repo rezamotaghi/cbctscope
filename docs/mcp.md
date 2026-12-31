@@ -4,7 +4,7 @@ CBCTScope ships a [Model Context Protocol](https://modelcontextprotocol.io) serv
 
 ## The fence
 
-Every tool is clinical **navigation** or **visualization**. This is a design constraint, not a disclaimer:
+Every tool is clinical **navigation** or **visualization**:
 
 - No tool returns findings, interpretations, or diagnoses. `snapshot` returns pixels with a one-line caption of the viewer state (volume, mode, window, slice numbers); reading the pixels is the human's job.
 - No tool executes agent-supplied code. The verb set is closed; the viewer rejects unknown verbs.
@@ -118,7 +118,7 @@ Three ways to connect a host, from the most manual to the least:
 
    Set `CBCTSCOPE_URL` if the viewer runs on a non-default port (default `http://localhost:3810`).
 
-2. **One-click bundle for Claude Desktop.** Each release carries `cbctscope-<version>.mcpb`, an [MCP Bundle](https://github.com/modelcontextprotocol/mcpb) of this server with its dependencies. Open the file with Claude Desktop, confirm the install, and set the viewer URL in the extension's settings if it is not the default. The bundle installs the MCP half only: the viewer itself still runs from the repository (see the README). Build it locally with `npm run mcpb`.
+2. **One-click bundle for Claude Desktop.** Each release carries `cbctscope-<version>.mcpb`, an [MCP Bundle](https://github.com/modelcontextprotocol/mcpb) of this server with its dependencies. Open the file with Claude Desktop, confirm the install, and set the viewer URL in the extension's settings if it is not the default. The bundle installs the MCP half only: the viewer is the local app or the desktop app (see the README). Build it locally with `npm run mcpb`.
 
 3. **Agent Skill.** `skills/cbctscope-reading/SKILL.md` is an [Agent Skill](https://agentskills.io) that teaches a host the verbs, the fence, and the reading choreographies. Copy or symlink the folder into the host's skills directory.
 

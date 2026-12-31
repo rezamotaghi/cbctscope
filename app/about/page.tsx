@@ -41,7 +41,7 @@ export default function About() {
         <a href={AUTHOR_URL} target="_blank" rel="noopener noreferrer">
           Dr. Reza Motaghi
         </a>
-        , a board-certified oral and maxillofacial radiologist, who reads with it. He reads oral and maxillofacial imaging
+        , a board-certified oral and maxillofacial radiologist. He reads oral and maxillofacial imaging
         every day and also develops, evaluates and trains imaging AI. He is the creator of{' '}
         <a href={RADIGRADE_URL} target="_blank" rel="noopener noreferrer">
           Radigrade

@@ -20,8 +20,8 @@ CBCTScope is research software for visualizing and navigating cone-beam CT
 volumes and 2D dental radiographs on the user's own computer. It is intended
 for research, education, and methodological work such as multi-reader studies.
 
-> **CBCTScope is not a medical device.** It produces no findings,
-> no measurements-as-conclusions, and no diagnoses, in the interface or over
+> **CBCTScope is not a medical device.** It produces no findings
+> and no diagnoses, in the interface or over
 > the AI-agent connection. Do not use it for clinical decision-making.
 > Density values in CBCT are approximate by nature; every number the software
 > reports is raw geometry or raw density, and its interpretation is the

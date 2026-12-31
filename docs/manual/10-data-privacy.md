@@ -2,8 +2,6 @@
 
 ## 10.1 The stance
 
-The safe behavior is the only behavior the software has:
-
 - Scans are read **in place** from the folder you pick. Nothing is copied,
   converted, imported, or uploaded; closing the source releases it untouched.
 - There is no account, and no instance receives scans: the website is static
@@ -15,13 +13,13 @@ The safe behavior is the only behavior the software has:
   it binds to 127.0.0.1 and rejects any request whose Host or Origin is not
   loopback, so neither another device on your network nor a hostile web page
   in another browser tab can reach it.
-- Absolute file paths never reach the browser or an agent transcript. The
+- The viewer gives no absolute file path to the browser or to an agent. The
   interface shows a short display label built from the last folder and file
   names, plus technical geometry only.
 
 ## 10.2 What is written to disk, and where
 
-The viewer writes exactly one folder, the app-data folder `~/.cbctscope`
+The repository viewer keeps its data in one folder, the app-data folder `~/.cbctscope`
 (relocatable with the `CBCTSCOPE_DATA` environment variable). It contains:
 
 - **Annotation sidecars**: your measurements, labels, saved views, and 3D
@@ -54,8 +52,8 @@ CBCTScope uploads no scan; it cannot govern what leaves this machine by
 other routes. Three habits close the loop:
 
 - **Folder names appear on screen.** The display label is built from your
-  export's folder and file names; name exports neutrally before recording or
-  presenting.
+  export's folder and file names; name exports neutrally before recording,
+  presenting or switching an agent on.
 - **Exports and snapshots are ordinary files.** Once written to Downloads,
   their handling falls under your institution's data rules, not the
   viewer's.
@@ -74,7 +72,7 @@ other routes. Three habits close the loop:
 ## 10.5 The web build
 
 The web build (section 2.5) is static files: the site sends the viewer's code
-to your browser, and the page sends your scan nowhere.
+to your browser, and your scan is read in the tab.
 
 - **What stays in the tab.** The files you open are read from your disk into
   the browser tab's memory. Volumes, stitched volumes, and the phantom live
@@ -86,7 +84,7 @@ to your browser, and the page sends your scan nowhere.
   marks, the browser remembers that you acknowledged the research-use
   dialogue and, if you set up the in-page agent, its provider, endpoint and
   model id. Never the API key: that stays in the agent frame's memory only.
-- **Nothing is uploaded.** The page carries a Content Security Policy whose
+- **The network rule.** The page carries a Content Security Policy whose
   network rule (`connect-src`) forbids it to contact any host but its own.
   The in-page agent (section 9.6) runs in an isolated frame with a policy of its
   own that allows the three model providers' API hosts and a model server on

@@ -32,8 +32,8 @@ export default function Legal() {
 
       <h2 id="privacy">Privacy</h2>
       <p>
-        Scans you open, and the marks you make on them, never leave your browser: the viewer reads them in the tab and sends
-        them nowhere. The site sets no cookies and has no accounts.
+        The viewer reads the scans you open in the tab and sends the files nowhere, and the marks you make on them stay in
+        your browser. The site sets no cookies and has no accounts.
       </p>
       <p>
         Your settings and marks are kept in your browser&apos;s own storage on your device. Clearing this site&apos;s data in
@@ -53,9 +53,10 @@ export default function Legal() {
         .
       </p>
       <p>
-        The optional agent is off until you switch it on. When you do, your prompts and snapshots of the view go directly from
-        your browser to the model provider you chose, under your own account with that provider, or to a model server on your
-        own computer; this site receives nothing.
+        The optional agent is off until you switch it on. When you do, your prompts, snapshots of the view and the
+        viewer&apos;s state go directly from your browser to the model provider you chose, under your own account with that
+        provider, or to a model server on your own computer; this site receives nothing. The state includes the scan&apos;s
+        display label, built from the names of the folder and file you opened, and the names of your saved views.
       </p>
       <p>
         Under the GDPR you have the right of access, rectification, erasure, restriction of processing, data portability and

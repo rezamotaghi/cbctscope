@@ -21,8 +21,8 @@ and switches to Pano.
 > shows no agent banner and accepts no MCP commands. It has instead the opt-in
 > in-page agent on your own model account (section 9.6).
 
-The agent can only do what a hand on the mouse could do: open, look, move,
-bookmark, capture. This is a design constraint, not a disclaimer:
+The agent can only do what a hand on the mouse could do (open, look, move,
+bookmark, capture):
 
 - No verb returns findings, interpretations, or diagnoses. `snapshot` returns
   pixels with a one-line caption of the viewer state; reading the pixels is the
@@ -76,7 +76,7 @@ environment variable (default `http://localhost:3810`).
 `cbctscope-<version>.mcpb`, an MCP Bundle of this server. Download it from the
 release page, open it with Claude Desktop, confirm the install, and set the
 viewer URL in the extension's settings if yours is not the default. The bundle
-installs the agent half only; the viewer itself still runs from the repository
+installs the agent half only; the viewer is the local app or the desktop app
 (chapter 2).
 
 **Agent Skill.** The repository ships `skills/cbctscope-reading/SKILL.md`, a
@@ -180,9 +180,10 @@ Until you start the setup the strip is one row: what the agent is, **Set up the
 navigation agent**, and **Close**. The same header button or the strip's one
 **Close** closes it. You type a request in the panel
 ("show the left TMJ in sagittal, bone window"), and
-a model on your own account moves the viewer with the same fifteen verbs as
-the MCP server (section 9.3), through the same verb handling in the page. It
-never produces findings. The surface stays those fifteen verbs; the agent gets
+a model on your own account moves the viewer with the verbs of
+the MCP server (section 9.3), except the two that open a scan, through the same
+verb handling in the page. It
+never produces findings. The surface stays those verbs; the agent gets
 nothing more.
 
 **Off by default.** The agent is off every time the page loads and sends

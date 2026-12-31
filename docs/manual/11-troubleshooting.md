@@ -106,9 +106,9 @@
 - **The browser asks about the folder**: that is the browser's own wording,
   not ours. Chrome, Edge and Arc ask **Allow this site to view and copy
   files?** (it "will be able to view and make its own copies of files in" the
-  folder; **Don't Allow** or **Allow**). Brave and Firefox, which use the
-  classic input, ask **Upload N files to this site?** with an **Upload**
-  button where they are Chromium-based. Dropping the folder on the viewer
+  folder; **Don't Allow** or **Allow**). Brave and Firefox use the
+  classic file picker; Chromium-based browsers such as Brave then ask
+  **Upload N files to this site?** with an **Upload** button. Dropping the folder on the viewer
   shows no confirmation, and neither does Safari (section 4.6). In every case
   the files are read into the tab's memory and are sent nowhere
   (section 10.5).
@@ -143,7 +143,7 @@
   and an open browser tab must be running (section 9.2). Start the viewer,
   open the tab, retry.
 - **A banner says another tab holds the agent connection**: the newest tab
-  always does (section 9.4). Close the extra tab, or work by hand in this
+  always does (section 9.5). Close the extra tab, or work by hand in this
   one.
 
 If a problem is not listed here, report it on the project's GitHub issues
